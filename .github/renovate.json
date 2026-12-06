@@ -1,0 +1,23 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "enabledManagers": ["dockerfile"],
+  "packageRules": [
+    {
+      "description": "Ignore every dependency in the Dockerfile except the paperless-ngx base image",
+      "matchManagers": ["dockerfile"],
+      "matchPackageNames": ["!ghcr.io/paperless-ngx/paperless-ngx"],
+      "enabled": false
+    },
+    {
+      "description": "Update the paperless-ngx base image and merge automatically once the PR build passes",
+      "matchManagers": ["dockerfile"],
+      "matchPackageNames": ["ghcr.io/paperless-ngx/paperless-ngx"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true,
+      "commitMessageTopic": "paperless-ngx base image"
+    }
+  ]
+}

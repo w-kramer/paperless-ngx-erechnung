@@ -1,0 +1,12 @@
+# yamlfix configuration
+
+[tool.yamlfix]
+section_whitelines = 1
+whitelines = 1
+sequence_style = "block_style"
+line_length = 150
+quote_representation = "\"\"\""
+comments_min_spaces_from_content = 2
+comments_require_starting_space = true
+comments_whitelines = 1
+explicit_start = false
