@@ -1,7 +1,7 @@
 # Template from https://github.com/bitbetterde/paperless-ngx-erechnung
 # This Dockerfile extends the official paperless-ngx image to include the erechnung plugin
 
-FROM ghcr.io/paperless-ngx/paperless-ngx:3.6.2
+FROM ghcr.io/paperless-ngx/paperless-ngx:3.6.3
 
 USER root
 RUN apt-get update && apt-get install -y --no-install-recommends \
